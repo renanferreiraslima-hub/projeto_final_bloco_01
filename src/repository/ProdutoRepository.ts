@@ -1,9 +1,9 @@
 import { Produto } from "../model/Produto";
 
-export interface ContaRepository{
+export interface ProdutoRepository{
 
-    procurarPorNumero(ID: number): void;
-    listarTodas(): void;
+    procurarPorId(ID: number): void;
+    listarTodos(): void;
     cadastrar(produto: Produto): void;
     atualizar(produto: Produto): void;
     deletar(ID: number): void;

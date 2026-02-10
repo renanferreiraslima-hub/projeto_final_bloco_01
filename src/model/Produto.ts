@@ -63,7 +63,7 @@ export abstract class Produto{
 
         switch(this._tipo){
             case 1:
-                tipo = "Fabricação Própria";
+                tipo = "Fabricacao Própria";
             break;
             case 2:
                 tipo = "Revenda";
@@ -78,6 +78,6 @@ export abstract class Produto{
         console.log(`ID: ${this._id}`);
         console.log(`Nome do produto: ${this._nome}`);
         console.log(`Tipo da conta: ${tipo}`);
-        console.log(`Preço: ${formatarMoeda(this._preco)}`);
+        console.log(`Preco: ${formatarMoeda(this._preco)}`);
     }
 }
