@@ -52,7 +52,7 @@ export function main() {
                 keyPress()
                 break;
             case 4:
-                console.log(Colors.fg.whitestrong, "\n\nAtualizar Dados da Produto\n\n", Colors.reset);
+                console.log(Colors.fg.whitestrong, "\n\nAtualizar Dados do Produto\n\n", Colors.reset);
 
                 keyPress()
                 break;
@@ -62,7 +62,7 @@ export function main() {
                 keyPress()
                 break;
                 default:
-                console.log(Colors.fg.whitestrong, "\nOpção Inválida!\n", Colors.reset);
+                console.log(Colors.fg.whitestrong, "\nOpção Inválida! Escolha uma das opções do menu inicial\n", Colors.reset);
 
                 keyPress()
         }
